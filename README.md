@@ -44,3 +44,9 @@ GitHub Pages vie mať len jednu vlastnú doménu na repozitár, preto .sk nejde 
 
 Zdroj je tento priečinok (`Docs/site/privacy/index.html` v repe Dattalu). Po zmene skopíruj
 súbor do repozitára webu a commitni — GitHub Pages ho zverejní do pár minút.
+
+## Vyhľadávače
+
+`robots.txt` a `sitemap.xml` sú v koreni stránky, každá stránka má `<link rel="canonical">`.
+Pri novej stránke ju dopíš do `sitemap.xml`. Overovací súbor z Google Search Console
+(`google….html`) patrí tiež do koreňa a nesmie sa zmazať.
